@@ -12,7 +12,7 @@ class SpyCatCreate(SpyCatBase):
 
 
 class SpyCatUpdate(BaseModel):
-    salary: int
+    salary: float
 
 
 class SpyCatOut(SpyCatBase):
