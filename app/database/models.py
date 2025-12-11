@@ -14,7 +14,7 @@ class SpyCat(Base):
     years_of_experience: Mapped[int] = mapped_column(Integer, nullable=False)
     breed: Mapped[str] = mapped_column(String(100), nullable=False)
     salary: Mapped[float] = mapped_column(DECIMAL(10, 2), nullable=False)
-    has_active_mission: Mapped[bool] = mapped_column(Boolean, nullable=False)
+    has_active_mission: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
 
     missions = relationship("Mission", back_populates="cat")
 
