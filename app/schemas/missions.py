@@ -3,7 +3,7 @@ from typing import List, Optional
 from .targets import TargetCreate
 
 class MissionBase(BaseModel):
-    complete: bool = False
+    completed: bool = False
 
 
 class MissionCreate(MissionBase):
