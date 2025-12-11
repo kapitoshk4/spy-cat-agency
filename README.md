@@ -15,7 +15,7 @@ Tech Stack
 
 **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/SpyCatAgency.git](https://github.com/your-username/SpyCatAgency.git)
+   git clone [https://github.com/kapitoshk4/spy-cat-agency.git](https://github.com/kapitoshk4/spy-cat-agency.git)
    cd SpyCatAgency
    ```
 ### 2. Create and activate a virtual environment:
